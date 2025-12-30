@@ -1,0 +1,24 @@
+#
+
+# how do we access static variable ?
+# inside instance method using self or class name
+# in a constructor using self or class name
+# in a class method using cls variable or class name
+# in a static method using class name
+# outside of the class using object or class name
+
+#
+# how do we delete the static variable ?
+# del classname.Staticvariablename
+# inside classmethod we can use cls variable: del cls:Staticvariablename
+
+# where we can declare static varaible ?
+# inside a class but outside of method
+# in a constructor by using class name
+# in a instance method by using class name
+# in a classmethod using class name or cls varible
+# staticmethod by using class name
+
+====
+
+T
